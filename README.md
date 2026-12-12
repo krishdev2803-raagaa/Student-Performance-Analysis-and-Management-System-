@@ -110,7 +110,7 @@ Need 8 more marks to pass C Prog
 
 | Member | Module | File |
 |---|---|---|
-| Krish (Collaborator) | Records and file handling | `student.c` |
+| Krish (Team lead) | Records and file handling | `student.c` |
 | Sri Harish | Grades and results | `grade.c` |
 | Sridarshan | Toppers and report | `report.c` |
 | Gokul Anand | Improvement advisor | `improve.c` |
